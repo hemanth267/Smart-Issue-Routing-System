@@ -147,6 +147,8 @@ Implement custom routing algorithms
 Create specialized escalation rules
 Integrate external APIs
 Contributing
+
+REFERENCE: https://github.com/BhuwanSKumar/smart-issue-management-system
 Fork the repository
 Create a feature branch
 Implement changes with tests
